@@ -12,6 +12,7 @@ The electrical parts:
 * Extra servo wires because of the distance from the ESC to the control board.
   * No servo, I guess that for the FPV
 
+That's around $150 or ~110€
 The Frame:
 ----------
 * 32mm PVC pipe.
