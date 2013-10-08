@@ -1,0 +1,2 @@
+* [Hobbyking](http://www.hobbyking.com) Reseller for Radio Control Planes, Helicopters, Cars, Boats, FPV and Quadcopters -  
+* [V-tail Quad | Flite Test](http://flitetest.com/articles/v-tail-quad) a simple v-tail quad copter
