@@ -4,7 +4,8 @@ The electrical parts:
 * KK 2.0 control board from [Hobbyking](http://www.hobbyking.com/hobbyking/store/__24723__hobbyking_kk2_0_multi_rotor_lcd_flight_control_board.html) $30
 * Motors. DT750 750 Kv from [Hobbyking](http://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=6247)  4x$12.50
     * You cant use 4s according to specs, but it works well with 3s and 10x4.5 they draws 4.9amps each and produce 100w to hover a 1650gram h4 quad, hope that helps . 
-* ESC. 30 amp plush from [Hobbyking](http://www.hobbyking.com/hobbyking/store/__2164__TURNIGY_Plush_30amp_Speed_Controller.html) 4x$8.50
+* ESC. 30 amp plush from [Hobbyking](http://www.hobbyking.com/hobbyking/store/__2164__TURNIGY_Plush_30amp_Speed_Controller.html) 4x$13
+    *  You can use it with a 3S Lipo with 4 servos without problems
 * Propeller 10x4,5 from [Hobbyking](http://www.hobbyking.com/hobbyking/store/__25824__10x4_5_SF_Props_2pc_Standard_Rotation_2_pc_RH_Rotation_Black_.html) 2x$3
 * 3 or 4 cell batteries 2200 mah to 2500 mah [3S 25~50C](http://www.hobbyking.com/hobbyking/store/__11911__Turnigy_nano_tech_2200mah_3S_25_50C_Lipo_Pack.html) $18.
 * Extra motor wires because of the distance between the motors.
