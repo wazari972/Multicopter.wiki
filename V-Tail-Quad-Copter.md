@@ -13,6 +13,8 @@ The electrical parts:
   * No servo, I guess that for the FPV
 
 That's around $150 or ~110€
+Still missing: the remote controller, a battery charger
+
 The Frame:
 ----------
 * 32mm PVC pipe.
