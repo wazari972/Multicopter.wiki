@@ -13,7 +13,10 @@ The electrical parts:
   * No servo, I guess that for the FPV
 
 That's around $150 or ~110€
+
 Still missing: the remote controller, a battery charger
+
+First version will be run by the KK 2.0 control board, and the next one hopefully with Arduino
 
 The Frame:
 ----------
