@@ -1,2 +1,5 @@
 * [Hobbyking](http://www.hobbyking.com) Reseller for Radio Control Planes, Helicopters, Cars, Boats, FPV and Quadcopters -  
 * [V-tail Quad | Flite Test](http://flitetest.com/articles/v-tail-quad) a simple v-tail quad copter
+* [The Tricopter V2_5 build | Flite Test](http://flitetest.com/articles/The_Tricopter_V2_5_build)
+* [Tricopter - Scratch Build | Flite Test](http://flitetest.com/articles/tricopter-scratch-build)
+* [Tricopter - Scratch Build](http://forum.flitetest.com/showthread.php?3934-Tricopter-Scratch-Build&p=46494)
