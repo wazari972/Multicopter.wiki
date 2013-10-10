@@ -1,7 +1,7 @@
 The electrical parts:
 ---------------------
 * [Receiver](http://www.hobbyking.com/hobbyking/store/__14354__FrSky_DF_2_4Ghz_Combo_Pack_for_Futaba_w_Module_RX.html) 8 channels. $47
-* KK 2.0 control board from [Hobbyking](http://www.hobbyking.com/hobbyking/store/__24723__hobbyking_kk2_0_multi_rotor_lcd_flight_control_board.html) $30
+* [KK 2.0](http://mattrude.com/flight/components/flight-control-boards/kk2/) control board from [Hobbyking](http://www.hobbyking.com/hobbyking/store/__24723__hobbyking_kk2_0_multi_rotor_lcd_flight_control_board.html) $30
 * Motors. DT750 750 Kv from [Hobbyking](http://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=6247)  4x$12.50
     * You cant use 4s according to specs, but it works well with 3s and 10x4.5 they draws 4.9amps each and produce 100w to hover a 1650gram h4 quad, hope that helps . 
 * ESC. 30 amp plush from [Hobbyking](http://www.hobbyking.com/hobbyking/store/__2164__TURNIGY_Plush_30amp_Speed_Controller.html) 4x$13
