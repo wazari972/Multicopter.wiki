@@ -4,3 +4,4 @@
 * [Tricopter - Scratch Build | Flite Test](http://flitetest.com/articles/tricopter-scratch-build)
 * [Tricopter - Scratch Build](http://forum.flitetest.com/showthread.php?3934-Tricopter-Scratch-Build&p=46494)
 * [The quadcopter : control the orientation » The bored engineers](http://theboredengineers.com/2012/05/the-quadcopter-basics/)
+* [Quadcopter/Flight control - Wikipedia, the free encyclopedia](http://en.wikipedia.org/wiki/Quadcopter#Flight_control)
