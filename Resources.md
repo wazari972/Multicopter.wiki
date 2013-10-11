@@ -5,6 +5,7 @@
 * [Tricopter - Scratch Build](http://forum.flitetest.com/showthread.php?3934-Tricopter-Scratch-Build&p=46494)
 * [The quadcopter : control the orientation » The bored engineers](http://theboredengineers.com/2012/05/the-quadcopter-basics/)
 * [Quadcopter/Flight control - Wikipedia, the free encyclopedia](http://en.wikipedia.org/wiki/Quadcopter#Flight_control)
+* [e-eCalc - the most reliable RC Calculator on the Web](http://www.ecalc.ch/)
 
 * Explanation of [PWM/pulse-width modulation](http://en.wikipedia.org/wiki/Pulse-width_modulation): 
 
@@ -12,3 +13,8 @@
   * http://pcbheaven.com/wikipages/PWM_Modulation/
   * http://www-cdr.stanford.edu/dynamic/servo/
   * https://projects.drogon.net/raspberry-pi/wiringpi/software-pwm-library/
+
+* Flight control:
+  * http://www.dfrobot.com/wiki/index.php/9_Degrees_of_Freedom_-_Razor_IMU_%28SKU:SEN0073%29
+  * http://blog.mobileapes.com/2010/05/what-ive-done-until-now.html
+  * http://blog.tkjelectronics.dk/2012/03/quadcopters-how-to-get-started/ (Section Motor, ESC)
