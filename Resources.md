@@ -14,6 +14,7 @@
   * http://www-cdr.stanford.edu/dynamic/servo/
   * https://projects.drogon.net/raspberry-pi/wiringpi/software-pwm-library/
   * http://codeandlife.com/2012/07/03/benchmarking-raspberry-pi-gpio-speed/
+  * http://raspberrypi.stackexchange.com/questions/298/can-i-use-the-gpio-for-pulse-width-modulation-pwm
 
 * Flight control:
   * http://www.dfrobot.com/wiki/index.php/9_Degrees_of_Freedom_-_Razor_IMU_%28SKU:SEN0073%29
