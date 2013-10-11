@@ -18,3 +18,4 @@
   * http://www.dfrobot.com/wiki/index.php/9_Degrees_of_Freedom_-_Razor_IMU_%28SKU:SEN0073%29
   * http://blog.mobileapes.com/2010/05/what-ive-done-until-now.html
   * http://blog.tkjelectronics.dk/2012/03/quadcopters-how-to-get-started/ (Section Motor, ESC)
+  * http://copter.ardupilot.com/
