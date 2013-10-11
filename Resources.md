@@ -19,3 +19,5 @@
   * http://blog.mobileapes.com/2010/05/what-ive-done-until-now.html
   * http://blog.tkjelectronics.dk/2012/03/quadcopters-how-to-get-started/ (Section Motor, ESC)
   * http://copter.ardupilot.com/
+  * http://fpvcentral.net/2012/07/kk-2-0-kk2-multicopter-controller-review/
+  * http://mattrude.com/flight/components/flight-control-boards/kk2/
