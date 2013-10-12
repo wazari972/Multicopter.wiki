@@ -7,6 +7,9 @@
 * [Quadcopter/Flight control - Wikipedia, the free encyclopedia](http://en.wikipedia.org/wiki/Quadcopter#Flight_control)
 * [e-eCalc - the most reliable RC Calculator on the Web](http://www.ecalc.ch/)
 
+* General explanations
+  * http://www.geekmag.fr/quadricoptere-fonctionnement-configuration-et-pilotage-rc/
+
 * Explanation of [PWM/pulse-width modulation](http://en.wikipedia.org/wiki/Pulse-width_modulation): 
 
   * http://en.wikipedia.org/wiki/Servo_control
@@ -24,3 +27,4 @@
   * http://copter.ardupilot.com/
   * http://fpvcentral.net/2012/07/kk-2-0-kk2-multicopter-controller-review/
   * http://mattrude.com/flight/components/flight-control-boards/kk2/
+  * http://www.geekmag.fr/openpilot-crer-votre-drone-petit-prix/
