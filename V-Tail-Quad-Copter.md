@@ -10,7 +10,6 @@ The electrical parts:
 * [Turnigy nano-tech 2200mah 3S 25~50C Lipo](http://www.hobbyking.com/hobbyking/store/__11911__turnigy_nano_tech_2200mah_3s_25_50c_lipo_pack.html) 2x
 * Extra motor wires because of the distance between the motors.
 * Extra servo wires because of the distance from the ESC to the control board.
-  * No servo, I guess that for the FPV
 
 First version will be run by the KK 2.0 control board, and the next one hopefully with Arduino
 
