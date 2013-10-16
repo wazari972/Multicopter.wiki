@@ -3,7 +3,8 @@ The electrical parts:
 * Radio transmitter
   * Tx: [COCKPIT SX M-LINK](http://www.multiplex-rc.de/en/products/categories/products/details/productgroup/aircraft-models/productcategory/cockpit-sx-m-link/product/cockpit-sx-vario-set-m-link-telemetry-24-ghz-1.html?tx_lwshopitems_pi1[controller]=Product&cHash=003b1142c054d9281a61be5a1e9d95d4)
   * Rx: [RX-7-DR M-LINK](http://www.multiplex-rc.de/en/products/categories/products/details/productgroup/rc-accessories/productcategory/elapor-models/product/receiver-rx-7-dr-m-link-24-ghz.html?tx_lwshopitems_pi1[action]=show&tx_lwshopitems_pi1[controller]=Product&cHash=a0f336455c02f907c4649dc95c0bc6ca) 2.4 ghz with telemetry
-* [KK 2.0 control board](http://www.hobbyking.com/hobbyking/store/__24723__hobbyking_kk2_0_multi_rotor_lcd_flight_control_board.html) 
+* [KK 2.0 control board](http://www.hobbyking.com/hobbyking/store/__24723__hobbyking_kk2_0_multi_rotor_lcd_flight_control_board.html)
+  * and its [USB interface](http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=27990), if it gets back in stock one day
 * [Motors. DT750 750 Kv](http://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=6247) 4x
 * [ESC HK SS Series 35-40A ](http://www.hobbyking.com/hobbyking/store/__6461__hobbyking_ss_series_35_40a_esc.html) 4x
 * [10x4.5 SF Props 2pc Standard Rotation/2 pc RH Rotation](http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=25823&buddycode=0BD3CC51-843B-4383-9B85-CA6A0D00E180) (Red and green)
