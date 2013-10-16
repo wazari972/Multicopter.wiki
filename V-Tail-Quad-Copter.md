@@ -6,7 +6,7 @@ The electrical parts:
 * [KK 2.0 control board](http://www.hobbyking.com/hobbyking/store/__24723__hobbyking_kk2_0_multi_rotor_lcd_flight_control_board.html)
   * and its [USB interface](http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=27990), if it gets back in stock one day
 * [Motors. DT750 750 Kv](http://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=6247) 4x
-* [ESC HK SS Series 35-40A ](http://www.hobbyking.com/hobbyking/store/__6461__hobbyking_ss_series_35_40a_esc.html) 4x
+* [ESC HK SS Series 35-40A ](http://www.hobbyking.com/hobbyking/store/__6461__hobbyking_ss_series_35_40a_esc.html) 4x ([manual](http://www.hobbyking.com/hobbyking/store/uploads/811103388X7478X20.pdf))
 * [10x4.5 SF Props 2pc Standard Rotation/2 pc RH Rotation](http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=25823&buddycode=0BD3CC51-843B-4383-9B85-CA6A0D00E180) (Red and green)
 * [Turnigy nano-tech 2200mah 3S 25~50C Lipo](http://www.hobbyking.com/hobbyking/store/__11911__turnigy_nano_tech_2200mah_3s_25_50c_lipo_pack.html) 2x
 * Extra motor wires because of the distance between the motors.
