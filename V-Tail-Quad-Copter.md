@@ -34,8 +34,8 @@ Wires, cables and connectors
 * Servo wires
   * 5m: 14.50€
   * no female/female wire for rx/fc connection, so:
-     * 3x Female connector (funtaba) 30cm: 6.75€
-     * 5x (Male/)Female wire extension (funtaba) 10cm: 18.75€
+     * 3x Male connector (funtaba) 30cm: 6.75€
+     * 5x Male(/Female) wire extension (funtaba) 10cm: 18.75€
 
 ==> wire price: 65€
 
