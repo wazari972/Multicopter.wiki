@@ -12,24 +12,30 @@ The electrical parts:
    * Output voltage: 5.5v
 * [10x4.5 SF Props 2pc Standard Rotation/2 pc RH Rotation](http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=25823&buddycode=0BD3CC51-843B-4383-9B85-CA6A0D00E180) (Red and green)
 * [Turnigy nano-tech 2200mah 3S 25~50C Lipo](http://www.hobbyking.com/hobbyking/store/__11911__turnigy_nano_tech_2200mah_3s_25_50c_lipo_pack.html) 2x
-* Extra motor wires because of the distance between the motors.
-* Extra servo wires because of the distance from the ESC to the control board.
 
 First version will be run by the KK 2.0 control board, and the next one hopefully with Arduino
+
+W
 
 The Frame:
 ----------
 * 32mm PVC pipe.
+  * The distance between the rear and front motors 600mm.
+  * The distance between front motors 600mm (590mm)
+  * The distance between the rear motors 280mm (300mm)
+  * 2x1m: 3.38€
 * 4 pc PVC T-connection, 2 is the front motor mount. And 2 for connecting the frame together.
+  * 4x: 7€
 * 2 pc. off wall mounting bracket for PVC pipes. Under the grey box where the control board is mounted.
 * 1 pc off electrical box 80x80mm for flight control board and receiver.
+  * 1.25€
 * Some screws in the T-connection to secure them in place.
 * Zip ties for connecting motors.
-* The distance between the rear and front motors 600mm.
-* The distance between front motors 600mm (590mm)
-* The distance between the rear motors 280mm (300mm)
-* The angle on the rear motors is 25 degree, but I would increase that to get a faster yaw movement.
-* The weight is 1030 gram without battery and camera.
+  * 200x, various sizes: 1.90€
+* Rubber tap
+  * 0.95€
 * Velcro for mounting the batteries to the frame.
+* The angle on the rear motors is 25 degree.
+* The weight is 1030 gram without battery and camera.
 
 Original design based on [V-tail Quad | Flite Test](http://flitetest.com/articles/v-tail-quad)
