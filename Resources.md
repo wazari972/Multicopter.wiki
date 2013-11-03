@@ -28,3 +28,6 @@
   * http://fpvcentral.net/2012/07/kk-2-0-kk2-multicopter-controller-review/
   * http://mattrude.com/flight/components/flight-control-boards/kk2/
   * http://www.geekmag.fr/openpilot-crer-votre-drone-petit-prix/
+
+* Autopilots:
+  * [NextCopterPlus](http://code.google.com/p/nextcopterplus/) for kk2 (open source C code)
