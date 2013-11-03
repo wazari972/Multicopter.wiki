@@ -29,7 +29,7 @@ Wires, cables and connectors
 * Battery wiring
   * 2x XT60 male plugs: ...
   * 2x wire 16AWG, 1m red - 1m black: 13.80€
-  * 4x DIN Male/female plugs: 11.80€
+  * 4x DEANS Male/Female plugs: 11.80€
 
 * Servo wires
   * 5m: 14.50€
@@ -38,6 +38,7 @@ Wires, cables and connectors
      * 5x Male(/Female) wire extension (funtaba) 10cm: 18.75€
 
 ==> wire price: 65€
+(that's way too expensive, don't buy at idde-modelisme / Grenoble !)
 
 The Frame:
 ----------
