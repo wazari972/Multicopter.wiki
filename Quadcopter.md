@@ -1,4 +1,4 @@
-** Design turn-over:** it's now a 'traditional' quadcopter design, the tail (and propellers) of this model was way too close to the ground to be safely operated by a beginner !
+** Design turn-over:** it's now a 'traditional' H quadcopter design, the tail (and propellers) of the V-tail was way too close to the ground to be safely operated by a beginner !
 
 The electrical parts:
 ---------------------
