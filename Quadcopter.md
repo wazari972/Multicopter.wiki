@@ -1,4 +1,6 @@
-** Design turn-over:** it's now a 'traditional' H quadcopter design, the tail (and propellers) of the V-tail was way too close to the ground to be safely operated by a beginner !
+**Design turn-over:** it's now a 'traditional' H quadcopter design, the tail (and propellers) of the V-tail was way too close to the ground to be safely operated by a beginner !
+
+**Design turn-down:** my construct is too weak, I didn't put enough rigor while building it, so it's time to get rid of it and buy an off-the-self frame kit ... (HK Alien 560)
 
 The electrical parts:
 ---------------------
@@ -24,6 +26,8 @@ The electrical parts:
 ==> Electrical parts price: 160€ + 197$ (140€)
 
 First version will be run by the KK 2.0 control board, and the next one hopefully with Arduino
+
+--> full weight (batteries, motors, ...): 2200g
 
 Wires, cables and connectors
 -----------------------------
