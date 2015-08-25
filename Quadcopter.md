@@ -2,7 +2,7 @@ The electrical parts:
 ---------------------
 * Radio transmitter
   * Tx: [COCKPIT SX M-LINK](http://www.multiplex-rc.de/en/products/categories/products/details/productgroup/aircraft-models/productcategory/cockpit-sx-m-link/product/cockpit-sx-vario-set-m-link-telemetry-24-ghz-1.html?tx_lwshopitems_pi1[controller]=Product&cHash=003b1142c054d9281a61be5a1e9d95d4)
-  * Replacement battery: NiMh Tx 7.2V 2100mAh (40€)
+    * Replacement battery: NiMh Tx 7.2V 2100mAh (40€)
   * Rx: [RX-7-DR M-LINK](http://www.multiplex-rc.de/en/products/categories/products/details/productgroup/rc-accessories/productcategory/elapor-models/product/receiver-rx-7-dr-m-link-24-ghz.html?tx_lwshopitems_pi1[action]=show&tx_lwshopitems_pi1[controller]=Product&cHash=a0f336455c02f907c4649dc95c0bc6ca) 2.4 ghz with telemetry
     * Input voltage: 3.5v .. 9v
   * pack: 160€
