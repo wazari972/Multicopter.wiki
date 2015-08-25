@@ -1,7 +1,3 @@
-**Design turn-over:** it's now a 'traditional' H quadcopter design, the tail (and propellers) of the V-tail was way too close to the ground to be safely operated by a beginner !
-
-**Design turn-down:** my construct is too weak, I didn't put enough rigor while building it, so it's time to get rid of it and buy an off-the-self frame kit ... (HK Alien 560)
-
 The electrical parts:
 ---------------------
 * Radio transmitter
@@ -47,8 +43,14 @@ Wires, cables and connectors
 ==> wire price: 65€
 (that's way too expensive, don't buy at idde-modelisme / Grenoble !)
 
-The Frame:
+The Old Frame:
 ----------
+
+**Design turn-over:** it's now a 'traditional' H quadcopter design, the tail (and propellers) of the V-tail was way too close to the ground to be safely operated by a beginner !
+
+**Design turn-down (08/2015):** my construct is too weak, I didn't put enough rigor while building it, so it's time to get rid of it and buy an off-the-self frame kit ... (HK Alien 560)
+
+
 * 32mm PVC pipe.
   * The distance between the rear and front motors 600mm.
   * The distance between front motors 600mm (590mm)
