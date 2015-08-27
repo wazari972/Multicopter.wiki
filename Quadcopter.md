@@ -43,8 +43,12 @@ Wires, cables and connectors
 ==> wire price: 65€
 (that's way too expensive, don't buy at idde-modelisme / Grenoble !)
 
+The New Frame:
+--------------
+* Hobbyking [Alien 560](http://www.hobbyking.com/hobbyking/store/__51425__HobbyKing_174_Alien_560_Folding_Quad_Copter_Carbon_Fiber_Version_Kit_.html) ([assembly instructions](http://www.hobbyking.com/hobbyking/store/uploads/646621344X318849X41.pdf))
+
 The Old Frame:
-----------
+--------------
 
 **Design turn-over:** it's now a 'traditional' H quadcopter design, the tail (and propellers) of the V-tail was way too close to the ground to be safely operated by a beginner !
 
