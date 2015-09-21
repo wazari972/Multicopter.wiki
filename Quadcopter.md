@@ -19,6 +19,7 @@ The electrical parts:
   * Input voltage: 4.8v .. 6.0V
   * 32$
 * 4x [Motors. DT750 750 Kv](http://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=6247)
+  * Thrust measured: 900-1200g
   * 53.24$
 * 4x [ESC HK SS Series 35-40A ](http://www.hobbyking.com/hobbyking/store/__6461__hobbyking_ss_series_35_40a_esc.html) ([manual](http://www.hobbyking.com/hobbyking/store/uploads/811103388X7478X20.pdf))
    * Output voltage: 5.5v
