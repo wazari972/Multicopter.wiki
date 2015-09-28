@@ -33,7 +33,13 @@ The electrical parts:
 
 First version will be run by the KK 2.0 control board, and the next one hopefully with Arduino
 
---> full weight (batteries, motors, ...): 2200g
+--> full weight with old frame (batteries, motors, ...): 2200g
+
+The New Frame:
+--------------
+* Hobbyking [Alien 560](http://www.hobbyking.com/hobbyking/store/__51425__HobbyKing_174_Alien_560_Folding_Quad_Copter_Carbon_Fiber_Version_Kit_.html) ([assembly instructions](http://www.hobbyking.com/hobbyking/store/uploads/646621344X318849X41.pdf))
+
+--> full weight with new frame: 1.300kg
 
 Wires, cables and connectors
 -----------------------------
@@ -51,10 +57,6 @@ Wires, cables and connectors
 
 ==> wire price: 65€
 (that's way too expensive, don't buy at idde-modelisme / Grenoble !)
-
-The New Frame:
---------------
-* Hobbyking [Alien 560](http://www.hobbyking.com/hobbyking/store/__51425__HobbyKing_174_Alien_560_Folding_Quad_Copter_Carbon_Fiber_Version_Kit_.html) ([assembly instructions](http://www.hobbyking.com/hobbyking/store/uploads/646621344X318849X41.pdf))
 
 The Old Frame:
 --------------
