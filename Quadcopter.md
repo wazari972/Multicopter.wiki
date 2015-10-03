@@ -6,13 +6,14 @@ The electrical parts:
   * Rx: [RX-7-DR M-LINK](http://www.multiplex-rc.de/en/products/categories/products/details/productgroup/rc-accessories/productcategory/elapor-models/product/receiver-rx-7-dr-m-link-24-ghz.html?tx_lwshopitems_pi1[action]=show&tx_lwshopitems_pi1[controller]=Product&cHash=a0f336455c02f907c4649dc95c0bc6ca) 2.4 ghz with telemetry
     * Input voltage: 3.5v .. 9v
     * Output PPMs (brown outside in KK2):
-      1. AIL
-      2. ELE
-      3. RUDD
-      4. THR
-      5. na
-      6. na
-      7. AUX
+      * rcv -> KK2 (pos)
+      * 1 -> AIL (1)
+      * 2 -> ELE (2)
+      * 3 -> RUDD (4)
+      * 4 -> THR (3)
+      * na
+      * na
+      * 7 -> AUX (5)
   * 160€
 * [KK 2.0 control board](http://www.hobbyking.com/hobbyking/store/__24723__hobbyking_kk2_0_multi_rotor_lcd_flight_control_board.html)
   * and its [USB interface](http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=27990), if it gets back in stock one day
