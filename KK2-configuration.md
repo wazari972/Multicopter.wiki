@@ -1,6 +1,6 @@
 * Nice flight, maybe not enough power in sticks (2015/10/19)
 
-  * Stick scaling
+  * Stick scaling:
     - Roll/Pitch/Yaw: 15
     - Throttle: 65
   * Self level:
